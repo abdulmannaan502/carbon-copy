@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: carbon-copy
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: MESSAGING_MODE
+        value: DEMO
